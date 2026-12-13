@@ -87,10 +87,13 @@ The system uses an HC-SR04 ultrasonic sensor to measure the distance between the
 ### Circuit Wiring Diagram
 
 ![Smart Flood Warning System Wiring Diagram](wiring_diagram.jpg)
+<img width="1050" height="800" alt="wiring_diagram" src="https://github.com/user-attachments/assets/ed02ce25-1b8f-452a-97f4-8a1e76265352" />
+
 
 ### Project Prototype
 
 ![Smart Flood Warning System Prototype](project_prototype.jpg)
+<img width="638" height="650" alt="project_prototype" src="https://github.com/user-attachments/assets/72c1a8b5-688a-4167-a242-9eb1a5fbc8da" />
 
 ## 🎯 Project Objective
 
